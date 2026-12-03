@@ -61,6 +61,7 @@
 - [System Design - InterviewBit](https://www.interviewbit.com/courses/system-design/)
 - [System Design Interview Questions](https://www.interviewbit.com/system-design-interview-questions/)
 - [InterviewLegend](https://interviewlegend.com/guides/system-design) - system design interview walkthroughs organized by company
+- [Codemia](https://codemia.io/system-design) - system design practice problems with AI feedback on your design
 
 ### Mock Interviews
 - [Free online mock Interviews](https://www.pramp.com/)
