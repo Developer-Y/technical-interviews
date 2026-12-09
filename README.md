@@ -65,6 +65,7 @@
 ### Mock Interviews
 - [Free online mock Interviews](https://www.pramp.com/)
 - [Mock Interview -InterviewBit](https://www.interviewbit.com/mock-interview/)
+- [Tivrin Interview Prep](https://tivrin.com/tools/interview-prep) - role-specific technical and behavioral interview question banks with a live STAR answer coach and pacing timer
 
 ### Competitve Programming (Practice sites & Online Judges)
 - [Topcoder](https://www.topcoder.com/)
