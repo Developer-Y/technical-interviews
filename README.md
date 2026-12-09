@@ -61,6 +61,7 @@
 - [System Design - InterviewBit](https://www.interviewbit.com/courses/system-design/)
 - [System Design Interview Questions](https://www.interviewbit.com/system-design-interview-questions/)
 - [InterviewLegend](https://interviewlegend.com/guides/system-design) - system design interview walkthroughs organized by company
+- [Grokking System Design](https://github.com/design-gurus/grokking-system-design) - free open guide with system design interview question walkthroughs, building-block patterns, and cheat sheets
 
 ### Mock Interviews
 - [Free online mock Interviews](https://www.pramp.com/)
